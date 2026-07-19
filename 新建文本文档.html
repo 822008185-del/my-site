@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>我的第一个网站</title>
+    <style>
+        body{
+            margin:0;
+            font-family:Arial,sans-serif;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            height:100vh;
+            background:#0f172a;
+            color:white;
+        }
+
+        .card{
+            background:#1e293b;
+            padding:40px;
+            border-radius:16px;
+            text-align:center;
+            box-shadow:0 10px 30px rgba(0,0,0,.3);
+        }
+
+        h1{
+            margin:0;
+            color:#38bdf8;
+        }
+
+        p{
+            color:#cbd5e1;
+        }
+
+        button{
+            padding:10px 20px;
+            border:none;
+            border-radius:8px;
+            cursor:pointer;
+            background:#38bdf8;
+            color:white;
+            font-size:16px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="card">
+    <h1>🎉 Hello World</h1>
+    <p>这是我的第一个域名网站</p>
+
+    <button onclick="hello()">点我</button>
+</div>
+
+<script>
+function hello(){
+    alert("网站运行成功！");
+}
+</script>
+
+</body>
+</html>
